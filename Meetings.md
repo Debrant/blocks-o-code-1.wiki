@@ -11,7 +11,7 @@
 
 #### Meetings
 * Completed:
-  [Sunday, December 14th](https://github.com/erebus-labs/blocks-o-code/wiki/Meeting_14Dec)
+  * [Sunday, December 14th](https://github.com/erebus-labs/blocks-o-code/wiki/Meeting_14Dec)
 
 ### Meeting Minutes
 Notes from past meetings appended here.
