@@ -8,3 +8,5 @@
  * Documentation Standards
  * PDS
  * Project Schedule
+
+* Run Time: 2:05pm-3:45pm
