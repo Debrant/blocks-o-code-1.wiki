@@ -9,13 +9,9 @@
 * Schedule next meeting
 
 
-#### Sun Dec 14, 2014 - Google Hangout (Time TBD)
-* Action items to be completed:
-  * Contact advisor/sponsors
-  * L0 block diagram ideas
-* Review current set of questions
-* Additional brainstorming
-
+#### Meetings
+* Completed:
+  [Sunday, December 14th](https://github.com/erebus-labs/blocks-o-code/wiki/Meeting_14Dec)
 
 ### Meeting Minutes
 Notes from past meetings appended here.
