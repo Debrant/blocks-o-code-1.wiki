@@ -1,3 +1,5 @@
 [Meetings](https://github.com/erebus-labs/blocks-o-code/wiki/Meetings)
 
 [Concept Generation](https://github.com/erebus-labs/blocks-o-code/wiki/Concept_Generation)
+
+[Sponsor Notes](https://github.com/erebus-labs/blocks-o-code/wiki/Sponsor-Notes)
