@@ -26,3 +26,7 @@
    * Pros: 
    * Cons: Processing intensive, Durability
 
+ * Capacitive Coupling
+   * Typical Price: 
+   * Pros: 
+   * Cons: 
