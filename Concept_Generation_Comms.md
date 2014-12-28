@@ -2,7 +2,7 @@
 
 #### Type of Transmission:
  * IR
-   * Typical Price: 
+   * Typical Price: ~ $1.50 per block
    * Pros:
    * Cons:
 
