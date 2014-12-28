@@ -17,7 +17,7 @@
    * Cons: Exposed connector
 
  * Radio (RFID)
-   * Typical Price: 
+   * Typical Price: <$0.50 per tag.
    * Pros:
    * Cons:
 
