@@ -24,5 +24,5 @@
  * Visual Recognition
    * Typical Price: 
    * Pros: 
-   * Cons: Processing intensive
+   * Cons: Processing intensive, Durability
 
