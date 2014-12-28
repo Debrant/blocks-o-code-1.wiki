@@ -8,8 +8,8 @@
 
  * Inductive
    * Typical Price: 
-   * Pros:
-   * Cons:
+   * Pros: Shared system with power transmission
+   * Cons: Some complexity added (filters, adc) 
 
  * Direct Contact
    * Typical Price: -
