@@ -18,8 +18,8 @@
 
  * Radio (RFID)
    * Typical Price: <$0.50 per tag.
-   * Pros:
-   * Cons:
+   * Pros: Low power, simple secondary block interiors.
+   * Cons: 
 
  * Visual Recognition
    * Typical Price: 
