@@ -3,8 +3,8 @@
 #### Type of Transmission:
  * IR
    * Typical Price: ~ $1.50 per block
-   * Pros:
-   * Cons:
+   * Pros: 
+   * Cons: Cost per transceiver pair. Cheaper LEDs have low data transfer (kbytes)
 
  * Inductive
    * Typical Price: 
