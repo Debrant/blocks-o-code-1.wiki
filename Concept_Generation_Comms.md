@@ -4,7 +4,7 @@
  * IR
    * Typical Price: ~ $1.50 per block
    * Pros: 
-   * Cons: Cost per transceiver pair. Cheaper LEDs have low data transfer (kbytes)
+   * Cons: Cost per transceiver pair. Cheaper LEDs have low data transfer (kbytes), More simple systems would require support circuitry.
 
  * Inductive
    * Typical Price: 
