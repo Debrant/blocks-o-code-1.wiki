@@ -6,18 +6,18 @@
    * Pros: long life
    * Cons: we would have to reality check power specs for indoor use, locks us to minimum size, constant top orientation and limits writing on top surface. 
  * **Battery** 
-   * Typical Price: $1 central/$10 distributed. ~$0.5 for 3V disposable coin cell
+   * Typical Price: $1 central/$10 distributed. ~$0.5 for 3V coin cell
    * Pros: independent of environment
    * Cons: low mAH so replacement has to be factored in,
  * **Thermal** 
-   * Typical Price: $10
+   * Typical Price: 
    * Pros: 
-   * Cons: a big heat source is required.
+   * Cons: 
  * **Scavenged RF** 
    * Typical Price: Making antennas/charging circuits
    * Pros: very cheap, cool, long life
-   * Cons: very little power (10's of uW), we'd have to design and build our own.
+   * Cons: distributed only, very little power (10's of uW), we'd have to design and build our own.
  * **Wind-up**
-   * Typical Price: 
-   * Pros:
-   * Cons:
+   * Typical Price: $3-10 central
+   * Pros: lots of power
+   * Cons: central power only, winding a crank may be distracting from learning classroom goals, extra power regulation required 
