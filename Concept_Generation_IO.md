@@ -1,4 +1,48 @@
 ##User Interface
+
+###Inputs
+####Standard Blocks     
+> The fundamental grammar should contain 7 types of blocks:
+> * numbers (ints/doubles) – stringing these blocks together forms longer numbers [0,1,2,3,4,5]; [6,7,8,9,.]    
+> * variables    
+> * assignment operators (<-)    
+>     * Confusion in novice algebra students arises when using = in programming e.g x = x +1;    
+> algebraically this is not possible how can x take a value s.t. adding one is still the same value;
+> x-x = 1 ; 0 = 1 ??    
+> * simple binary operators (*,/,-,+,%?)    
+> * equivalence operators (<,>,==, !=,<=,>=)
+> * control block start/end
+> * program start/end
+
+####Sensor Blocks
+* Button
+* Touch sensor
+* Switch
+* Accelerometer
+* Temperature
+* Microphone
+* Photosensor
+* Potentiometer
+* Flex-sensor
+* Range-finder
+* Camera
+
+###Outputs
+####Standard Blocks
+* LCD Screen - Result?
+####Actuator Blocks
+* LCD Screen
+* Color LEDs
+    * Connection established?
+    * Error indicator?
+* Speaker
+* RGB Blocks
+* Vibration
+* Motor / Servo
+* Other signaling:
+    * RC Car?
+    * IR Messaging?
+
 ###Layout
 ####"1-Dimensional"
 Blocks are connected at left and right "terminals," aligned left, and read from top to bottom to construct a linear program flow.
@@ -22,5 +66,14 @@ Blocks can be connected at top, bottom, left, and right "terminals" of any given
 * Abstract relation to contemporary programming structure
 * More processing complexity per block
 
-###Inputs
-###Outputs
+### Other Notes:
+* What happens when blocks break?
+* Is the "program" executed continuously, or is there a "go" button?
+* Does the _orientation_ of the full block system make a difference?
+* "Recipes" - small projects that can be accomplished from standard block set (like an electronics kit) 
+* What about loading / saving data? SD card?
+    * Input / output files?
+    * Complementary programs / components? (i.e. functions, modules, or libraries) 
+        * Student-created
+        * Developer-provided
+    * Change block functionality / "re-flash" to new block type
