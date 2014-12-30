@@ -15,6 +15,7 @@
 > * program start/end
 
 ####Sensor Blocks
+These are possible input blocks to allow users to interact with the physical world for a more engaging experience. 
 * Button
 * Touch sensor
 * Switch
@@ -29,14 +30,19 @@
 
 ###Outputs
 ####Standard Blocks
-* LCD Screen - Result?
+Basic output has been presumed to show some calculated result:
+* LCD Screen
 
 ####Actuator Blocks
+Other output blocks can also provide additional interactivity for student engagement. 
 * LCD Screen
+* OLED Screen
 * Color LEDs
-    * Connection established?
-    * Error indicator?
+    * As their own independent output block
+    * To denote successful inter-block connection
+    * As an error indicator (assumes processor can push state back up to the block)
 * Speaker
+* 7-segment
 * RGB Blocks
 * Vibration
 * Motor / Servo
