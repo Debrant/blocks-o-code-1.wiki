@@ -2,10 +2,10 @@
 * Roles? (facilitator, time keeper, minutes taker)
   * Set times for agenda items
 * Status update - review action items since last meeting
-* Review any input from advisor/sponsors
+* Review any input from adviser/sponsors
 * Develop new set of action items
 * Delegate action items to members
-* Prioritize any questions for advisor/sponsors
+* Prioritize any questions for adviser/sponsors
 * Schedule next meeting
 
 
