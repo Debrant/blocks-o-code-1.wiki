@@ -16,6 +16,6 @@
  * [Sunday, December 28th](https://github.com/erebus-labs/blocks-o-code/wiki/Meeting_28Dec)
 
 * Planned:
-
+ * [Wednesday, January 7th](https://github.com/erebus-labs/blocks-o-code/wiki/Meeting_07Dec)
 ### Meeting Minutes
 Notes from past meetings appended here.
