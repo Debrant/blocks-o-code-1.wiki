@@ -34,24 +34,30 @@ These are possible input blocks to allow users to interact with the physical wor
 ###Outputs
 ####Standard Blocks
 Basic output has been presumed to show some calculated result:
-* LCD Screen
+
+| Sensor | $ per Unit | $ per ~25 Pieces |
+|--------|------------|------------------|
+| LCD Screen | [12.50](http://www.digikey.com/product-search/en?FV=fff40008%2Cfff80276&k=LCD&mnonly=0&newproducts=0&ColumnSort=1000011&page=1&stock=0&pbfree=0&rohs=0&quantity=&ptm=0&fid=0&pageSize=25) | 312.50 |
 
 ####Actuator Blocks
 Other output blocks can also provide additional interactivity for student engagement. 
-* LCD Screen
-* OLED Screen
-* Color LEDs
-    * As their own independent output block
-    * To denote successful inter-block connection
-    * As an error indicator (assumes processor can push state back up to the block)
-* Speaker
-* 7-segment
-* RGB Blocks
-* Vibration
-* Motor / Servo
-* Other signaling:
-    * RC Car?
-    * IR Messaging?
+
+| Sensor | $ per Unit | $ per ~25 Pieces |
+|--------|------------|------------------|
+| LCD Screen | [12.50](http://www.digikey.com/product-search/en?FV=fff40008%2Cfff80276&k=LCD&mnonly=0&newproducts=0&ColumnSort=1000011&page=1&stock=0&pbfree=0&rohs=0&quantity=&ptm=0&fid=0&pageSize=25) | 312.50 |
+| OLED Screen | [27.50](http://www.digikey.com/product-search/en?FV=fff40008%2Cfff80276%2C9800f1&k=LCD&mnonly=0&newproducts=0&ColumnSort=1000011&page=1&stock=0&pbfree=0&rohs=0&quantity=&ptm=0&fid=0&pageSize=25) | 687.50 |
+| Color LEDs: | [0.05](http://www.digikey.com/product-search/en/optoelectronics/led-indication-discrete/524729?k=led) | 1.25 |
+| As their own independent output block | | | 
+| To denote successful inter-block connection | | |
+| As an error indicator (assumes processor can push state back up to the block) | | |
+| Speaker | [4.00](http://www.digikey.com/product-search/en/audio-products/speakers/720966?k=speaker) | 100.00 |
+| 7-segment | [1.25](http://www.digikey.com/product-search/en/optoelectronics/display-modules-led-character-and-numeric/524324?k=7%20segment) | 31.25 |
+| Vibration | [4.00](http://www.mouser.com/ProductDetail/Parallax/28821/?qs=qy7CnzY7nG5MydYurKy0xA%3D%3D&kpid=549771512&gclid=CjwKEAiA28ilBRCy5cXrgtfTxTISJABgX7E24niP1Cmv7cM2-_n48v4FvP-tX9lgoguCJh8OvUs0JxoCGMDw_wcB) | 100.00 |
+| Motor / Servo | [13.00](http://www.digikey.com/product-search/en?FV=fff4000f%2Cfff80055&k=servo&mnonly=0&newproducts=0&ColumnSort=1000011&page=1&stock=0&pbfree=0&rohs=0&quantity=&ptm=0&fid=0&pageSize=25) | 325.00 |
+|Other signaling: | ?? | ?? |
+| RC Car? | | |
+| IR Messaging? | | |
+| Etc? | | |
 
 ###Layout
 ####"1-Dimensional"
