@@ -19,18 +19,17 @@ These are possible input blocks to allow users to interact with the physical wor
 
 | Sensor | $ per Unit | $ per ~25 Pieces |
 |--------|------------|------------------|
-| Button | 0.50 | 12.50 |
-| Touch sensor | 0.75 | 18.75 |
-| Switch | 0.25 | 6.25 |
-| Accelerometer | 0.75 | 18.75 |
-| Temperature | 0.25 | 6.25 |
-| Microphone | 1.00 | 25.00 |
-| Photosensor | 1.00 | 25.00 |
-| Rotary Potentiometer | 0.75 | 18.75 |
-| Flex-sensor | | |
-| Range-finder | | |
-| Camera | | |
-|----|----|----|
+| Button | [0.50](http://www.digikey.com/product-search/en/switches/pushbutton-switches/1114209?k=button&ColumnSort=1000011) | 12.50 |
+| Touch sensor | [0.75](http://www.digikey.com/product-search/en?FV=fff4001e%2Cfff8050d&k=capacitive+sensor&mnonly=0&newproducts=0&ColumnSort=1000011&page=1&stock=0&pbfree=0&rohs=0&quantity=&ptm=0&fid=0&pageSize=25) | 18.75 |
+| Switch | [0.25](http://www.digikey.com/product-search/en/switches/slide-switches/1115393?k=switch) | 6.25 |
+| Accelerometer | [0.75](http://www.digikey.com/product-search/en?FV=fff4001e%2Cfff80113&k=Accelerometer&mnonly=0&newproducts=0&ColumnSort=1000011&page=1&stock=0&pbfree=0&rohs=0&quantity=&ptm=0&fid=0&pageSize=25) | 18.75 |
+| Temperature | [0.25](http://www.digikey.com/product-search/en/sensors-transducers/temperature-sensors-transducers/1966391?k=Temperature) | 6.25 |
+| Microphone | [1.00](http://www.digikey.com/product-search/en/audio-products/microphones/720968?k=Microphone) | 25.00 |
+| Photosensor | [1.00](http://www.digikey.com/product-search/en/sensors-transducers/optical-sensors-photo-detectors-logic-output/1967050?k=Photosensor) | 25.00 |
+| Rotary Potentiometer | [0.75](http://www.digikey.com/product-search/en/potentiometers-variable-resistors/rotary-potentiometers-linear/262965/page/5?k=Rotary%20Potentiometer&ColumnSort=1000011) | 18.75 |
+| Flex-sensor | [15.00](http://www.digikey.com/product-search/en/sensors-transducers/flex-sensors/1967267?k=Flex%20sensor) | 365.00 |
+| Range-finder | [4.00](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#safe=off&tbm=shop&q=ultra+sonic+range+finder&spd=14966504278312560962) | 100.00 |
+| Camera | [4.00](http://www.digikey.com/product-search/en/sensors-transducers/image-sensors-camera/1966754?k=camera) | 100.00 |
 
 ###Outputs
 ####Standard Blocks
