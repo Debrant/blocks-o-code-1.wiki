@@ -16,17 +16,21 @@
 
 ####Sensor Blocks
 These are possible input blocks to allow users to interact with the physical world for a more engaging experience. 
-* Button
-* Touch sensor
-* Switch
-* Accelerometer
-* Temperature
-* Microphone
-* Photosensor
-* Potentiometer
-* Flex-sensor
-* Range-finder
-* Camera
+
+| Sensor | $ per Unit | $ per ~25 Pieces |
+|--------|------------|------------------|
+| Button | 0.50 | 12.50 |
+| Touch sensor | 0.75 | 18.75 |
+| Switch | 0.25 | 6.25 |
+| Accelerometer | 0.75 | 18.75 |
+| Temperature | 0.25 | 6.25 |
+| Microphone | 1.00 | 25.00 |
+| Photosensor | 1.00 | 25.00 |
+| Rotary Potentiometer | 0.75 | 18.75 |
+| Flex-sensor | | |
+| Range-finder | | |
+| Camera | | |
+|----|----|----|
 
 ###Outputs
 ####Standard Blocks
