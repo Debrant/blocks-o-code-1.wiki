@@ -14,5 +14,5 @@
 * PC on Site in 84 suite
 
 ##### Decisions:
-* Direct connections
-* 
+* Direct connections between block
+* Rechargeable power pack at processor
