@@ -4,7 +4,7 @@
 * Processor Discussion: 2:45 - 3:05
 * Git Discussion: 3:05 - 3:15
 * Processor Discussion: 3:15 - 4:00
-
+* Next Week: 4:00-4:15
 
 ##### Agenda:
 * Project Decisions (Project Requirement Documents)
