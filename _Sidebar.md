@@ -4,4 +4,4 @@
 
 [Sponsor Notes](https://github.com/erebus-labs/blocks-o-code/wiki/Sponsor-Notes)
 
-[Sponsor Notes](https://github.com/erebus-labs/blocks-o-code/wiki/Project-Documents)
+[Project Documents](https://github.com/erebus-labs/blocks-o-code/wiki/Project-Documents)
