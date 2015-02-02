@@ -6,7 +6,7 @@
 * [Item4](#Item4)
 * [Item 5](#Item5)
 * [Item 6](Meeting_1Jan#Item6)
-
+* [Item7](https://github.com/erebus-labs/blocks-o-code/wiki/Meeting_1Jan#Item7)
 ### Meeting Particulars and Organization
 
 **Core team in attendance**
