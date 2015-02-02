@@ -5,7 +5,7 @@
 * [Item3](#Item3)
 * [Item4](#Item4)
 * [Item 5](#Item5)
-* [Item 6](#Item6)
+* [Item 6](Meeting_1Jan#Item6)
 
 ### Meeting Particulars and Organization
 
