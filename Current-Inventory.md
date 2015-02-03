@@ -7,3 +7,4 @@ Table of on-hand or ordered parts for group use. Full details of purchases will 
 | BeagleBone | [BeagleBone Black](http://beagleboard.org/black) | Development SBC | Greg |
 | ATtiny45 | [ATTINY45-20PU](http://www.digikey.com/product-search/en?KeyWords=ATTINY45-20PU&WT.z_header=search_go) | uC with 6 I/O pins DIP | Greg |
 | ATtiny2313 | [ATTINY2313A-PU](http://www.digikey.com/product-search/en?KeyWords=ATTINY2313A-PU&WT.z_header=search_go) | uC with 18 I/O pins DIP | Greg |
+| ATtiny85 | [ATTINY85-20SU](http://www.mouser.com/ProductDetail/Atmel/ATtiny85-20SU/?qs=sGAEpiMZZMs0L%252b%252bydDbPCh5DOVg%252biUnV11OFai63pn4%3d) | uC with 6 I/O pins SMD | Jacob/LID |
