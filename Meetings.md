@@ -17,7 +17,7 @@
  * [Sunday, January 18th](https://github.com/erebus-labs/blocks-o-code/wiki/Meeting_18Jan)
  * [Sunday, January 25th](https://github.com/erebus-labs/blocks-o-code/wiki/Meeting_25Jan)
  * [Sunday, February 1th](https://github.com/erebus-labs/blocks-o-code/wiki/Meeting_1Jan)
- * [Sunday, February 8th](https://github.com/erebus-labs/blocks-o-code/wiki/Meeting_8Jan)
+ * [Sunday, February 8th](https://github.com/erebus-labs/blocks-o-code/wiki/Meeting_8FEB)
  
 ### Meeting Minutes
 Notes from past meetings appended here.
