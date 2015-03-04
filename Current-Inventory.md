@@ -6,5 +6,7 @@ Table of on-hand or ordered parts for group use. Full details of purchases will 
 | Intel Galileo | [Galileo Gen 1](http://www.intel.com/content/www/us/en/embedded/products/galileo/galileo-g1-product-brief.html) | Development SBC | LID Space Locker |
 | BeagleBone | [BeagleBone Black](http://beagleboard.org/black) | Development SBC | Greg / LID Locker |
 | ATtiny45 | [ATTINY45-20PU](http://www.digikey.com/product-search/en?KeyWords=ATTINY45-20PU&WT.z_header=search_go) | uC with 6 I/O pins DIP | Greg / LID Locker |
-| ATtiny2313A | [ATTINY2313A-PU](http://www.digikey.com/product-search/en?KeyWords=ATTINY2313A-PU&WT.z_header=search_go) | uC with 18 I/O pins DIP | Greg / LID Locker |
+| ATtiny4313* | [ATTINY4313-PU](http://www.digikey.com/product-detail/en/ATTINY4313-PU/ATTINY4313-PU-ND/2271083) | uC with 18 I/O pins DIP | Greg / LID Locker |
 | ATtiny85 | [ATTINY85-20SU](http://www.mouser.com/ProductDetail/Atmel/ATtiny85-20SU/?qs=sGAEpiMZZMs0L%252b%252bydDbPCh5DOVg%252biUnV11OFai63pn4%3d) | uC with 6 I/O pins SMD | Jacob/LID |
+
+*ATtiny4313 functionally identical to ATtiny2313A (shares the same datasheet). Unlike the 2313A, it is supported by `avr-dude`.
