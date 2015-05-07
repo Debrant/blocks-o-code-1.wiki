@@ -14,4 +14,4 @@ The steps are outlined here:
 * After the handshake has completed, the slave block receives its vector (through traditional software SPI).
 
 **Finally, a timing diagram of that custom handshake**:
-[[images/HandshakeDiagram.png]]
+[[images/HandshakeDiagramUpdated.png]]
