@@ -5,6 +5,8 @@ Table of on-hand or ordered parts for group use. Full details of purchases will 
 | Raspberry Pi | [Pi 1 Model B](http://www.raspberrypi.org/products/model-b/) | Development SBC | LID Space Locker |
 | Intel Galileo | [Galileo Gen 1](http://www.intel.com/content/www/us/en/embedded/products/galileo/galileo-g1-product-brief.html) | Development SBC | LID Space Locker |
 | BeagleBone | [BeagleBone Black](http://beagleboard.org/black) | Development SBC | Greg / LID Locker |
+| BeagleBone | [BeagleBone Black](http://beagleboard.org/black) | Development SBC | Tyler / LID Locker |
+| BeagleBone | [BeagleBone Black](http://beagleboard.org/black) | Development SBC | Jacob / LID Locker |
 | ATtiny45 | [ATTINY45-20PU](http://www.digikey.com/product-search/en?KeyWords=ATTINY45-20PU&WT.z_header=search_go) | uC with 6 I/O pins DIP | Greg / LID Locker |
 | ATtiny4313* | [ATTINY4313-PU](http://www.digikey.com/product-detail/en/ATTINY4313-PU/ATTINY4313-PU-ND/2271083) | uC with 18 I/O pins DIP | Greg / LID Locker |
 | ATtiny461V** | [ATTINY461V-PU](http://www.atmel.com/Images/Atmel-2588-8-bit-AVR-Microcontrollers-tinyAVR-ATtiny261-ATtiny461-ATtiny861_Datasheet.pdf) | uC with 18 I/O pins DIP | Greg / LID Locker |
