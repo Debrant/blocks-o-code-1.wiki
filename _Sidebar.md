@@ -6,4 +6,4 @@
 
 [Project Documents](https://github.com/erebus-labs/blocks-o-code/wiki/Project-Documents)
 
-[Weekly Progress Reports](https://github.com/erebus-labs/blocks-o-code/wiki/WPR)
+[Weekly Progress Reports](https://github.com/erebus-labs/blocks-o-code/issues?utf8=%E2%9C%93&q=label%3AWPR)
