@@ -3,7 +3,7 @@
 ####Team 34 Members
 + Nathan Bryant
 + Daniel Frister
-+ Tyler Thomas Hart
++ Tyler Hart
 + Jacob Mickiewicz
 + Greg Stromire
 
