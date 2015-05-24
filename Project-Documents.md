@@ -2,7 +2,7 @@
 
 #####[Project Proposal](https://github.com/erebus-labs/blocks-o-code/wiki/Project-Proposal)
 
-#####[Schedule](https://github.com/erebus-labs/blocks-o-code/wiki/Shedule)
+#####[Schedule](https://github.com/erebus-labs/blocks-o-code/wiki/Schedule)
 
-#####[Requirements Specifications](https://github.com/erebus-labs/blocks-o-code/wiki/Requirements-Specifications)
+
 
